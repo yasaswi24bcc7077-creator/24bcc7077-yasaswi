@@ -1,0 +1,104 @@
+
+body {
+    background: #fce0d7;
+    font-family: Arial;
+}
+
+h2 {
+    text-align: center;
+    color: #405b80;
+    font-size: 20px;
+}
+
+.container {
+    width: 280px;
+    margin: auto;
+    background: white;
+    border: 5px solid #547f89;
+    border-radius: 4px;
+}
+
+h3 {
+    text-align: center;
+    background: #eee;
+    color: gray;
+    padding: 12px;
+    margin: 0;
+    font-size: 14px;
+}
+
+form {
+    padding: 12px;
+    font-size: 8px;
+}
+
+label {
+    display: block;
+    color: #20a58c;
+    margin-bottom: 8px;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+}
+
+input:not([type=radio]):not([type=checkbox]):not([type=range]):not([type=file]),
+select, textarea {
+    width: 100%;
+    padding: 5px;
+    box-sizing: border-box;
+    border: 1px solid #ddd;
+    margin-top: 4px;
+    font-size: 8px;
+}
+
+.options {
+    color: black;
+    white-space: nowrap;
+}
+
+.options input {
+    margin: 3px 1px;
+}
+
+.income {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.income input {
+    width: 80%;
+}
+
+.income span {
+    background: #20b993;
+    color: white;
+    padding: 4px;
+}
+
+input[type=file] {
+    width: 100%;
+    font-size: 8px;
+}
+
+textarea {
+    resize: none;
+}
+
+.footer {
+    background: #eee;
+    margin: 10px -12px -12px;
+    padding: 8px;
+    text-align: right;
+}
+
+button {
+    background: #20b993;
+    color: white;
+    border: none;
+    padding: 7px 15px;
+    border-radius: 3px;
+}
